@@ -211,6 +211,8 @@ Configure these variables before starting the bot or API server:
 - `REALRPG_BASE_URL` (optional, defaults to `https://api.deepseek.com`)
 - `REALRPG_MODEL` (optional, defaults to `deepseek-chat`)
 - `REALRPG_CALENDAR_API_PASSWORD`
+- `REALRPG_WECHAT_BASE_URL` (optional, defaults to `https://ilinkai.weixin.qq.com`)
+- `REALRPG_DATA_DIR` (optional, defaults to `Data`)
 
 PowerShell example:
 
@@ -218,3 +220,13 @@ PowerShell example:
 $env:REALRPG_API_KEY="your-api-key"
 $env:REALRPG_CALENDAR_API_PASSWORD="your-calendar-password"
 ```
+
+## WeChat Official Connection
+
+The old local sidecar WebSocket integration has been replaced with the official WeChat ilink API flow.
+
+1. Run `python setup_wechat.py`
+2. Scan the printed QR content with WeChat and confirm login
+3. Run `python main.py`
+
+Credentials and sync state are stored under `Data/wechat/` by default and are ignored by git.

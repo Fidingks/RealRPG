@@ -42,6 +42,7 @@ Data/*.db
 Data/*.sqlite
 Data/*.sqlite3
 Data/*.json
+Data/wechat/
 room.json
 user.json
 data/
